@@ -48,5 +48,7 @@ We will measure total time it takes to complete a credit file and # of revisions
 ## 6. The ask
 
 1 + 2: stage-by-stage timestamps for last quarter's 118 files
+
 3. Define requirements with stakeholders (Compliance: Elena)
+
 4. Access to the 5 systems: Ledger, Atlas, Vault, Screen, Memo

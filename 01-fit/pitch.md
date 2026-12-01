@@ -39,16 +39,12 @@ flowchart LR
 We will measure total time it takes to complete a credit file and # of revisions per file. The target goal is 5 days to complete a credit file with 0 revisions for the in-scope checks for 15 files in a row.
 
 ## 5. What we don't know yet
-
 1. Is the 5-day median even reachable?
 2. How many days from the 11 day median are reduced if we address the four in-scope checks?
 3. Are we able to validate the in-scope checks prior to the credit file reaching the Compliance review step in the workflow?
 4. Who signs each step, and are we allowed to read the systems? (access and control risk)
 
 ## 6. The ask
-
-1 + 2: stage-by-stage timestamps for last quarter's 118 files
-
-3. Define requirements with stakeholders (Compliance: Elena)
-
+1. stage-by-stage timestamps for last quarter's 118 files
+2. Define requirements with stakeholders (Compliance: Elena)
 4. Access to the 5 systems: Ledger, Atlas, Vault, Screen, Memo

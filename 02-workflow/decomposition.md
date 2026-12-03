@@ -183,10 +183,9 @@ Written with Claude Code from your conversation with Elena (`personas/elena.md`)
 Success agreement: finding the waiver for a file
 
 Step: search the document store for the client name ("Harbor Logistics") and find the waiver, including one filed in a stale folder.
-
-Inputs. The system reads the document store, searching every folder that holds the client's name, stale or archived ones included. Elena asked for the exact list of documents and systems it reads. That list is still to be confirmed.
-Output. For each file it gives a list of the waivers it found, with the folder each one sits in. It never sends, clears or books anything. Elena asked for the form of the output. Not agreed yet.
-What counts as correct. Not agreed yet. Elena said there must be a definition you both sign before testing. You have not discussed what it is.
-The golden set. A fixed set of real past files, each with the right answer written down before the draft sees it. How many files, which ones and who labels them: not agreed yet.
-The data request. Not agreed yet. Nobody has said which past files, who pulls them or by when.
-What passing unlocks. Not agreed yet.
+1. **Inputs.** The system reads the document store, searching every folder that holds the client's name, stale or archived ones included. Elena asked for the exact list of documents and systems it reads. That list is still to be confirmed.
+2. **Output.** For each file it gives a list of the waivers it found, with the folder each one sits in. It never sends, clears or books anything. Elena asked for the form of the output. Not agreed yet.
+3.**What counts as correct.** Not agreed yet. Elena said there must be a definition you both sign before testing. You have not discussed what it is.
+4.**The golden set.** A fixed set of real past files, each with the right answer written down before the draft sees it. How many files, which ones and who labels them: not agreed yet.
+5.**The data request.** Not agreed yet. Nobody has said which past files, who pulls them or by when.
+6. **What passing unlocks.** Not agreed yet.

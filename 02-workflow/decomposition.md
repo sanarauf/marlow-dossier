@@ -184,8 +184,8 @@ Success agreement: finding the waiver for a file
 
 Step: search the document store for the client name ("Harbor Logistics") and find the waiver, including one filed in a stale folder.
 1. **Inputs.** The system reads the document store, searching every folder that holds the client's name, stale or archived ones included. Elena asked for the exact list of documents and systems it reads. That list is still to be confirmed.
-2. **Output.** For each file it gives a list of the waivers it found, with the folder each one sits in. It never sends, clears or books anything. Elena asked for the form of the output. Not agreed yet.
-3. **What counts as correct.** Not agreed yet. Elena said there must be a definition you both sign before testing. You have not discussed what it is.
-4. **The golden set.** A fixed set of real past files, each with the right answer written down before the draft sees it. How many files, which ones and who labels them: not agreed yet.
-5. **The data request.** Not agreed yet. Nobody has said which past files, who pulls them or by when.
-6. **What passing unlocks.** Not agreed yet.
+2. **Output.** For each file it gives a list of the waivers it found, with the folder each one sits in. It never sends, clears or books anything. The output should include: one entry per blocker, screen statuses quoted exactly, blanks are flagged, no verdicts. Ideally, a plain, scannable list.
+3. **What counts as correct.** Output names every blocker on the file and says where each one is. Anything it quotes from Screen, it quotes exactly as Northline set it.
+4. **The golden set.** Real past files, not invented ones, taken from the returns sample so that all four return reasons are covered. Add some files that went through with no return, and at least one with a block status. Twenty to thirty files is enough to start. I label the expected answer on each file myself. Where the policy is unclear I decide, because I own the policy reading. The vendor does not label its own test.
+5. **The data request.** I pull the files from the returns sample and label them. That takes about two weeks around my other reviews, so ask me now, not when the build is ready. The files you build with must not be the files I test with.
+6. **What passing unlocks.** I sign one page covering what goes in, what comes out, what counts as correct, which files are in the set and who labelled them, and a line that it never sends, clears or books. If it passes, it moves to the next stage of the pilot. Anything new, such as drafting the recommendation, needs a new agreement. When I review the results I want every failure, file by file, not just a pass rate.

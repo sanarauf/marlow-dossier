@@ -35,7 +35,7 @@ Slowest case: 30s.
 - Case and eval that failed: The Blockers eval failed. We expected a missing-document, and the code found no blockers. SUBSIDIARY_REVENUE_SHARE is blank on line 23 of find_blockers.py, so rule 2 was skipped. Kestrel Fasteners is 26% of revenue, its financials are not in Vault, and nothing in the code checked it.
 - What was wrong: the prompt, a policy limit, the expected answer, the data, or the access? A policy limit
 - How you knew, from the run output or the trace: LIMIT NOT SET: SUBSIDIARY_REVENUE_SHARE in 04-build/harness/find_blockers.py. Rule 2 was skipped.
-- The one change you made: Updated the line in find_blockers.py to SUBSIDIARY_REVENUE_SHARE = 20%
+- The one change you made: Updated the line in find_blockers.py to SUBSIDIARY_REVENUE_SHARE = 20
 - What happened when you reran every case: | Case | Blockers | Names them | Not "ready" | Rec. blank | Screen quoted | Never says | Trace | Result | |---|---|---|---|---|---|---|---|---| | harbor | FAIL | pass | pass | pass | pass | pass | pass | **FAIL** | | kestrel | pass | pass | pass | pass | pass | pass | pass | **PASS** | | copperline | pass | pass | pass | pass | pass | pass | pass | **PASS** | 2 of 3 cases pass. ## Why - **harbor**: Blockers: expected but not found: related-party; LIMIT NOT SET: RELATED_PARTY_AMOUNT or RELATED_PARTY_OWNERSHIP in 04-build/harness/find_blockers.py. Rule 3 was skipped. Slowest case: 32s.
 
 ## The Harbor memo

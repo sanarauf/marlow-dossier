@@ -5,7 +5,7 @@
 
 ## The benchmark pre-flight check
 
-> Move to integrated testing when the number of return causes reaches zero on 15 files in a row, and the median cycle time of 5 days or less has not been triggered.
+> Move to integrated testing when the number of unidentified blockers in the draft reaches zero on 15 files in a row, and a draft says a file is ready when a blocker is open has not been triggered.
 
 ## Schedule
 
